@@ -123,7 +123,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
-<style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+<style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }
+/* Ornamen Mega Mendung Cirebon di sisi desktop */
+.mega-mendung{position:fixed;top:0;height:100vh;width:min(34vw,420px);background:url('assets/mega-mendung.png') right center/contain no-repeat;pointer-events:none;z-index:0;opacity:.9}
+.mega-mendung.kanan{right:0}
+.mega-mendung.kiri{left:0;transform:scaleX(-1)}
+@media (max-width:900px){.mega-mendung{display:none}}
+</style>
 <style>
 body.locked{overflow:hidden}
 #envelope-overlay{position:fixed;inset:0;z-index:50;background:linear-gradient(170deg,#6B1D2F,#4E051A);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;transition:opacity .8s ease,visibility .8s}
@@ -148,6 +154,7 @@ body.locked{overflow:hidden}
 </style>
 </head>
 <body class="bg-light-surface text-light-on-surface font-body antialiased locked">
+<div class="mega-mendung kiri" aria-hidden="true"></div><div class="mega-mendung kanan" aria-hidden="true"></div>
 <div id="envelope-overlay" role="dialog" aria-label="Amplop pembuka undangan">
   <div class="envelope" aria-hidden="true">
     <div class="envelope-body"></div>
